@@ -1,0 +1,9 @@
+# make.fun kit files — never commit these; only the entry ships.
+RULES.txt
+competition.yaml
+kit.json
+protocol.schema.json
+baselines/
+cli/
+dataset/
+harness/
